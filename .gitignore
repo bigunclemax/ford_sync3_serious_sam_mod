@@ -1,0 +1,8 @@
+# Game data is supplied by the user from their own Serious Sam TFE copy.
+/SyncMyMod/files/game_data/serioussam/*
+!/SyncMyMod/files/game_data/serioussam/.gitkeep
+
+# OS/editor junk
+.DS_Store
+*~
+*.swp
